@@ -9,7 +9,7 @@ A dark, minimal static photography site. No build step: plain HTML, CSS, and a l
 - Nature (`albums/nature.html`)
 - Portraits (`albums/portraits.html`)
 - Black & White (`albums/black-white.html`)
-- Favorites (`albums/favorites.html`): a short hand-picked selection from all five albums; filled by `build-favorites.py` from `favorites.json` (not in the nav; linked from the home page gallery portals; noindex and out of the sitemap while empty)
+- Favorites (`albums/favorites.html`): a short hand-picked selection from all five albums; filled by `build-favorites.py` from `favorites.json` (linked from the top nav and the home page gallery portals; noindex and out of the sitemap while empty)
 
 Processed images live under `images/<album-slug>/`. Originals are kept out of this repository.
 
