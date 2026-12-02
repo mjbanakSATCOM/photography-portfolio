@@ -2375,3 +2375,28 @@ body.lightbox-open { position: fixed; left: 0; right: 0; width: 100%; }
   .site-nav::before { content: ""; flex-basis: 100%; order: 1; height: 0; }
   .site-nav a:nth-child(n+4) { order: 2; }
 }
+
+/* Favorites: home portal while the album has no photos yet, and the empty-album note */
+.portal-favorites .portal-window {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 45%, #1b2a20 0%, #0b120e 70%);
+}
+.portal-favorites .portal-window picture { display: contents; }
+.portal-favorites .portal-mark {
+  position: static;
+  width: 72%;
+  height: auto;
+  max-width: 72%;
+}
+.favorites-empty {
+  max-width: 38rem;
+  margin: 2rem auto 4rem;
+  padding: 0 var(--page-pad);
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.55;
+  color: var(--soft);
+}

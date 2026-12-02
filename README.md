@@ -9,6 +9,7 @@ A dark, minimal static photography site. No build step: plain HTML, CSS, and a l
 - Nature (`albums/nature.html`)
 - Portraits (`albums/portraits.html`)
 - Black & White (`albums/black-white.html`)
+- Favorites (`albums/favorites.html`): a short hand-picked selection from all five albums; filled by `build-favorites.py` from `favorites.json` (not in the nav; linked from the home page gallery portals; noindex and out of the sitemap while empty)
 
 Processed images live under `images/<album-slug>/`. Originals are kept out of this repository.
 
@@ -19,6 +20,11 @@ Processed images live under `images/<album-slug>/`. Originals are kept out of th
 3. Save files as `images/<album-slug>/img-XXXX.jpg`, `img-XXXX-thumb.jpg`, and matching `.webp` files if you have them.
 4. Add a `.photo-link` block to the album page, using the other album pages as a template. Set `width` and `height` to the real pixel sizes. The visible caption (`data-alt`) is the photo title from the file name, or “Album name, photo N”; the thumbnail’s `alt` is a short factual description of the photo (never a place name).
 5. Update the photograph count on the album page. The home page gallery portals (one random photo per album, albums taken from the nav) are rebuilt by `build-portals.py` in the pipeline folder; nothing per photo is needed on `index.html`.
+
+## Share images and sitemap
+
+- Each album page has its own social share image (`assets/share/<album>.jpg`, 1200x630, a crop of one of that album's photos, no EXIF), set in the page's `og:image` / `twitter:image`. The choice per album lives in `share-images.json` in the pipeline folder; `build-share-images.py` regenerates the crops and the meta tags. Home, About and Contact keep the logo image.
+- `sitemap.xml` dates (`<lastmod>`) come from `update-sitemap.py` (pipeline folder): an album's date is the last commit (or today, if uncommitted) that changed which photos or titles it holds; Home is the newest of its own change and every album. Run it at the end of each photo sync, before committing.
 
 ## Contact and about
 
