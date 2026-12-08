@@ -25,6 +25,8 @@ Processed images live under `images/<album-slug>/`. Originals are kept out of th
 
 - Each album page has its own social share image (`assets/share/<album>.jpg`, 1200x630, a crop of one of that album's photos, no EXIF), set in the page's `og:image` / `twitter:image`. The choice per album lives in `share-images.json` in the pipeline folder; `build-share-images.py` regenerates the crops and the meta tags. Home, About and Contact keep the logo image.
 - `sitemap.xml` dates (`<lastmod>`) come from `update-sitemap.py` (pipeline folder): an album's date is the last commit (or today, if uncommitted) that changed which photos or titles it holds; Home is the newest of its own change and every album. Run it at the end of each photo sync, before committing.
+- `sitemap.xml` is also an image sitemap: each album page entry (Favorites included) lists every photo on that page as `<image:image>` with the absolute URL of the web-sized photo and its artistic title from `photo-names.json`. The same `update-sitemap.py` run keeps these entries current.
+- The home hero has phone-sized copies (`images/hero/autumn-light-800.webp/.jpg`, `autumn-light-1200.webp/.jpg`, no EXIF). Phones held upright load one of them through `<source media="(max-width: 767px) and (orientation: portrait)">` with `sizes="125vw"`; larger screens and phones on their side keep the 2400px original.
 
 ## Contact and about
 

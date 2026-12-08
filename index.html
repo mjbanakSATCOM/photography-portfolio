@@ -52,6 +52,9 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-bg" aria-hidden="true">
         <picture>
+          <!-- Phones held upright get a phone-sized copy (800w or 1200w); sizes="125vw" because the tall hero crops the wide photo, so it is drawn larger than the screen is wide. Everything else keeps the 2400px original -->
+          <source media="(max-width: 767px) and (orientation: portrait)" type="image/webp" srcset="images/hero/autumn-light-800.webp 800w, images/hero/autumn-light-1200.webp 1200w" sizes="125vw">
+          <source media="(max-width: 767px) and (orientation: portrait)" type="image/jpeg" srcset="images/hero/autumn-light-800.jpg 800w, images/hero/autumn-light-1200.jpg 1200w" sizes="125vw">
           <source type="image/webp" srcset="images/hero/autumn-light.webp">
           <img src="images/hero/autumn-light.jpg" alt="" width="2400" height="1410" fetchpriority="high">
         </picture>

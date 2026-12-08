@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lanternandleavesphotography.com/</loc>
     <lastmod>2026-12-02</lastmod>
@@ -7,37 +8,665 @@
   <url>
     <loc>https://lanternandleavesphotography.com/albums/black-white.html</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-01.jpg</image:loc>
+      <image:title>Moon Over Sleeping Arches</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-02.jpg</image:loc>
+      <image:title>The Lone Sentinel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-03.jpg</image:loc>
+      <image:title>Before the Hunt Rides Out</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-04.jpg</image:loc>
+      <image:title>Braided and Proud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-05.jpg</image:loc>
+      <image:title>Flock Beneath the Fells</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-06.jpg</image:loc>
+      <image:title>Chasing Light in the Cloister</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-07.jpg</image:loc>
+      <image:title>The Abbey Sends Up Beacons</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-08.jpg</image:loc>
+      <image:title>Beacon Under Brooding Skies</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-09.jpg</image:loc>
+      <image:title>Stones Asleep in the Lake</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-10.jpg</image:loc>
+      <image:title>A Ruin Twice Seen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-11.jpg</image:loc>
+      <image:title>Where Storms Are Born</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-12.jpg</image:loc>
+      <image:title>Suspended Over the Rail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-13.jpg</image:loc>
+      <image:title>Thunder at the Gallop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-14.jpg</image:loc>
+      <image:title>Fortress at Weather&#x27;s Edge</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-15.jpg</image:loc>
+      <image:title>Grace on a Curving Stem</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-16.jpg</image:loc>
+      <image:title>Lamplight in the Wood</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-17.jpg</image:loc>
+      <image:title>Crossing into the Mist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-19.jpg</image:loc>
+      <image:title>Head Bowed to the Grass</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-20.jpg</image:loc>
+      <image:title>Castle Beyond the Tidepools</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-21.jpg</image:loc>
+      <image:title>The Only Color Left</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-22.jpg</image:loc>
+      <image:title>Young Riders, Steady Hands</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-23.jpg</image:loc>
+      <image:title>What the Walls Remember</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-24.jpg</image:loc>
+      <image:title>White Steed, Black Stage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-25.jpg</image:loc>
+      <image:title>The Mountain Keeps Its Counsel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-26.jpg</image:loc>
+      <image:title>An Embrace Behind Glass</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-27.jpg</image:loc>
+      <image:title>Glass, Grid and Glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-28.jpg</image:loc>
+      <image:title>Wild Hair, Gentle Eye</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-29.jpg</image:loc>
+      <image:title>A Corridor of Echoes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-30.jpg</image:loc>
+      <image:title>When the Revelers Have Gone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-32.jpg</image:loc>
+      <image:title>Summer Rolled and Waiting</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-34.jpg</image:loc>
+      <image:title>Pilgrims Before the Glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-35.jpg</image:loc>
+      <image:title>Where the Forest Begins</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-36.jpg</image:loc>
+      <image:title>Twilight Under Spreading Boughs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-37.jpg</image:loc>
+      <image:title>Petals Raised to Heaven</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-38.jpg</image:loc>
+      <image:title>Unfolding in Shadow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-39.jpg</image:loc>
+      <image:title>A Spire Across Still Reeds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-40.jpg</image:loc>
+      <image:title>Bare Trees in Procession</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-41.jpg</image:loc>
+      <image:title>Vows Written in Pages</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-42.jpg</image:loc>
+      <image:title>Forgotten Barn, Patient Moss</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-43.jpg</image:loc>
+      <image:title>Silver Ebb on the Ledges</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-44.jpg</image:loc>
+      <image:title>Vigil Against the Night</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-45.jpg</image:loc>
+      <image:title>Birches Whispering Together</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-46.jpg</image:loc>
+      <image:title>A Star Grown from Earth</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-47.jpg</image:loc>
+      <image:title>The Last to Let Go</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-48.jpg</image:loc>
+      <image:title>Wanderers in White Silence</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-49.jpg</image:loc>
+      <image:title>Midnight Swan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-50.jpg</image:loc>
+      <image:title>Night at the West Front</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-51.jpg</image:loc>
+      <image:title>Wings Above the Circle</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/city-architecture.html</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0807.jpg</image:loc>
+      <image:title>Gallery After Dark</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1101.jpg</image:loc>
+      <image:title>A Fir Dressed for Christmas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1131.jpg</image:loc>
+      <image:title>Red Umbrella, Grey Rain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/storypost.jpg</image:loc>
+      <image:title>Currents of Strangers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mg-4445.jpg</image:loc>
+      <image:title>Ruins Bathed in Color</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1837.jpg</image:loc>
+      <image:title>Wheels at Rest</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-2014.jpg</image:loc>
+      <image:title>A Throne of Bronze</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/pano2.jpg</image:loc>
+      <image:title>Red Box, White Wood</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/paris2006-086-dxo-raw.jpg</image:loc>
+      <image:title>Coins for a Far View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/studleyroyalpanocropped1-edit.jpg</image:loc>
+      <image:title>A Folly in the Green</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mg-5027.jpg</image:loc>
+      <image:title>Petals Dried for Keeping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mg-5031.jpg</image:loc>
+      <image:title>Tools Hung Up for Winter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mjb0320.jpg</image:loc>
+      <image:title>Ribbons of Night Light</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0792.jpg</image:loc>
+      <image:title>Standing Watch in Bronze</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1357.jpg</image:loc>
+      <image:title>Empires at Arm&#x27;s Length</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1401.jpg</image:loc>
+      <image:title>Timbers Reaching Heavenward</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-5340.jpg</image:loc>
+      <image:title>A Lantern Keeps the Door</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0043-edit.jpg</image:loc>
+      <image:title>Wreaths in Lit Windows</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-5583.jpg</image:loc>
+      <image:title>Words Cast Long Shadows</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-6311-edit.jpg</image:loc>
+      <image:title>Peering Through the Gates</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-8643-edit.jpg</image:loc>
+      <image:title>Steel Mane, Open Sky</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-8657-edit.jpg</image:loc>
+      <image:title>Where the Window Prays</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mg-4642.jpg</image:loc>
+      <image:title>A Clock Tower Dreams</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0984-edit.jpg</image:loc>
+      <image:title>Crown Among the Spires</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-2401-edit.jpg</image:loc>
+      <image:title>Glass Hymns in Stone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-3119-edit.jpg</image:loc>
+      <image:title>Stone Wings Before the Storm</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0566.jpg</image:loc>
+      <image:title>Snow on the Gallery Lamp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-8421-edit.jpg</image:loc>
+      <image:title>Cloaked Beside the Pool</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-8696-edit.jpg</image:loc>
+      <image:title>Crimson Canopy, Empty Chair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-5950-edit.jpg</image:loc>
+      <image:title>Stone Keep, Glass Towers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/favorites.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-04.jpg</image:loc>
+      <image:title>Braided and Proud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-10.jpg</image:loc>
+      <image:title>A Ruin Twice Seen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-15.jpg</image:loc>
+      <image:title>Grace on a Curving Stem</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-17.jpg</image:loc>
+      <image:title>Crossing into the Mist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-21.jpg</image:loc>
+      <image:title>The Only Color Left</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-24.jpg</image:loc>
+      <image:title>White Steed, Black Stage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-27.jpg</image:loc>
+      <image:title>Glass, Grid and Glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-28.jpg</image:loc>
+      <image:title>Wild Hair, Gentle Eye</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-36.jpg</image:loc>
+      <image:title>Twilight Under Spreading Boughs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-48.jpg</image:loc>
+      <image:title>Wanderers in White Silence</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/black-white/bw-50.jpg</image:loc>
+      <image:title>Night at the West Front</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1131.jpg</image:loc>
+      <image:title>Red Umbrella, Grey Rain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/mg-4445.jpg</image:loc>
+      <image:title>Ruins Bathed in Color</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/morning-glory.jpg</image:loc>
+      <image:title>The Sky Catches Fire</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/fb-556583759.jpg</image:loc>
+      <image:title>A Morning Dreamed in Mist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/whitby-evening.jpg</image:loc>
+      <image:title>The Long Walk Seaward</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/horse-and-sun.jpg</image:loc>
+      <image:title>Warm as Late Sun</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7250.jpg</image:loc>
+      <image:title>Dapples and Tweed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/img-0870.jpg</image:loc>
+      <image:title>Brushstrokes and Salt Air</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mjb0965-2-edit-topaz-sharpen-auto-denoise-edit.jpg</image:loc>
+      <image:title>Bouquet in a Gentle Haze</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/img-2904-edit.jpg</image:loc>
+      <image:title>A Leap Across the Giants</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/landscapes.html</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-2691.jpg</image:loc>
+      <image:title>Where the Old Ones Sleep</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-4567.jpg</image:loc>
+      <image:title>Bright Wind, Restless Water</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/fb-556583759.jpg</image:loc>
+      <image:title>A Morning Dreamed in Mist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/morning-glory.jpg</image:loc>
+      <image:title>The Sky Catches Fire</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/studly-royal-summer.jpg</image:loc>
+      <image:title>A Temple Kept by Summer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/whitby-evening-tide.jpg</image:loc>
+      <image:title>The Tide Comes Home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/whitby-evening.jpg</image:loc>
+      <image:title>The Long Walk Seaward</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/whitby-harbor-2.jpg</image:loc>
+      <image:title>Blue Hour on the Hillside</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/whitby-harbor.jpg</image:loc>
+      <image:title>Harbor Lights Awake</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-6409-edit.jpg</image:loc>
+      <image:title>Spring Greens, Ancient Arches</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-6700.jpg</image:loc>
+      <image:title>Lambs Beneath Old Walls</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-2709-dxo-raw.jpg</image:loc>
+      <image:title>Gold on the Hill Road</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-2827-edit.jpg</image:loc>
+      <image:title>Rooted in Stone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-0813-edit.jpg</image:loc>
+      <image:title>A Kite Before the Rain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-5237.jpg</image:loc>
+      <image:title>Winter Holds Its Breath</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-9840-edit.jpg</image:loc>
+      <image:title>The Quiet Track</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/mg-9921-edit.jpg</image:loc>
+      <image:title>Light Between the Trunks</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-0677-edit.jpg</image:loc>
+      <image:title>Bowed Under New Snow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-3469.jpg</image:loc>
+      <image:title>A Boat Beneath Two Bows</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/landscapes/img-5285-edit.jpg</image:loc>
+      <image:title>The Path Toward the Keep</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/nature.html</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/autumn-light.jpg</image:loc>
+      <image:title>Autumn Lit from Within</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/catching-the-light.jpg</image:loc>
+      <image:title>One Leaf, All the Sky</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/horse-and-sun.jpg</image:loc>
+      <image:title>Warm as Late Sun</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7584-edit.jpg</image:loc>
+      <image:title>A Curious Neighbor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-3378-dxo-raw.jpg</image:loc>
+      <image:title>Fire at the Lily&#x27;s Heart</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-3411.jpg</image:loc>
+      <image:title>Sun with a Violet Heart</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6767.jpg</image:loc>
+      <image:title>Flame-Kissed Tulips</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6775.jpg</image:loc>
+      <image:title>Twin Lanterns of Spring</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6776-edit.jpg</image:loc>
+      <image:title>A Riot of Petals</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6778-edit-edit.jpg</image:loc>
+      <image:title>Raspberry Crowns</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6779.jpg</image:loc>
+      <image:title>Leaning into Each Other</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-3436-dxo-raw.jpg</image:loc>
+      <image:title>Orchid in Flight</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-4933.jpg</image:loc>
+      <image:title>Crocus Wakes Early</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-5198-edit.jpg</image:loc>
+      <image:title>Holding On to the Glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-5204-edit.jpg</image:loc>
+      <image:title>Autumn Under Blue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-6772.jpg</image:loc>
+      <image:title>Three Quiet Candles</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7217-edit.jpg</image:loc>
+      <image:title>Poise in the Ring</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7232.jpg</image:loc>
+      <image:title>Showday Grace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7250.jpg</image:loc>
+      <image:title>Dapples and Tweed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-7913-edit.jpg</image:loc>
+      <image:title>Old Friends at the Wall</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/img-8898-edit.jpg</image:loc>
+      <image:title>Shaggy Lords of the Glen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-9668-edit.jpg</image:loc>
+      <image:title>A Chorus of Pink</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/nature/mg-9672-edit.jpg</image:loc>
+      <image:title>Pale Stars in Green</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/portraits.html</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/img-0870.jpg</image:loc>
+      <image:title>Brushstrokes and Salt Air</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/fb-36451459.jpg</image:loc>
+      <image:title>Low Notes, Long Years</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/ally.jpg</image:loc>
+      <image:title>Gold-Spun Silence</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/summer-eve.jpg</image:loc>
+      <image:title>Waiting at the Old Door</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/edit3.jpg</image:loc>
+      <image:title>Pale Morning Thoughts</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/img-4702.jpg</image:loc>
+      <image:title>Laughter Among the Ruins</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/img-2904-edit.jpg</image:loc>
+      <image:title>A Leap Across the Giants</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mg-0282-edit-edit.jpg</image:loc>
+      <image:title>Dusk in Teal and Rose</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mg-02482.jpg</image:loc>
+      <image:title>Turning from the Dark</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/sammi1noframe.jpg</image:loc>
+      <image:title>Half a Secret</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mjb0445.jpg</image:loc>
+      <image:title>Copper Curls at Rest</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mjb0965-2-edit-topaz-sharpen-auto-denoise-edit.jpg</image:loc>
+      <image:title>Bouquet in a Gentle Haze</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mjb0974-2-edit.jpg</image:loc>
+      <image:title>One Last Look Back</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mg-0214-edit-edit-edit.jpg</image:loc>
+      <image:title>Held in Warm Shadow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/portraits/mg-2635.jpg</image:loc>
+      <image:title>A Pause in the Window</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/about.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/contact.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/thanks.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
