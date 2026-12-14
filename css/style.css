@@ -1657,8 +1657,6 @@ body.lightbox-open {
   .about-film-play svg { width: 22px; height: 22px; }
 }
 
-/* Light photo protection (pairs with forest.js) */
-img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 
 /* Contact page: dark, blurred autumn-forest background (fixed layer, not
    background-attachment: fixed, so it is scroll-safe on phones), faded
@@ -2261,7 +2259,6 @@ h1, h2, h3, .portal-name, .prose h1, .contact-print-body h1 { font-weight: 400; 
 .lightbox-figure { will-change: transform; }
 .lightbox.is-open .lightbox-figure { opacity: var(--fade, 1); }
 .lightbox.is-dragging { background: rgba(4, 7, 5, calc(0.97 * var(--fade, 1))); }
-.lightbox-image { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 .lightbox-caption { display: flex; gap: 0.9rem; align-items: baseline; justify-content: center; text-align: center; }
 .lightbox-count {
   font-family: var(--serif);

@@ -33,7 +33,6 @@
     '<div class="lightbox-stage">' +
     '<figure class="lightbox-figure">' +
     '  <picture>' +
-    '    <source class="lightbox-webp" type="image/webp">' +
     '    <img class="lightbox-image" alt="" draggable="false">' +
     "  </picture>" +
     '  <figcaption class="lightbox-caption"><span class="lightbox-name"></span><span class="lightbox-count"></span></figcaption>' +
@@ -47,7 +46,6 @@
   var stage = root.querySelector(".lightbox-stage");
   var figure = root.querySelector(".lightbox-figure");
   var img = root.querySelector(".lightbox-image");
-  var webp = root.querySelector(".lightbox-webp");
   var nameEl = root.querySelector(".lightbox-name");
   var countEl = root.querySelector(".lightbox-count");
   var hint = root.querySelector(".lightbox-hint");
@@ -75,22 +73,11 @@
     };
   }
 
-  /* Phones get the 1600px copy unless the screen really needs more pixels. */
-  function bestWebp(d, forceFull) {
-    if (!d.webp) return "";
-    if (forceFull || !d.mid || !d.width || !d.height) return d.webp;
-    var vw = window.innerWidth, vh = window.innerHeight;
-    var cssW = Math.min(vw, vh * d.width / d.height);
-    var need = cssW * Math.min(3, window.devicePixelRatio || 1);
-    var midW = d.width >= d.height ? 1600 : 1600 * d.width / d.height;
-    return midW >= need * 0.9 ? d.mid : d.webp;
-  }
-
   function preload(i) {
     var list = currentLinks();
     if (list.length < 2) return;
     var d = photoData(list[(i + list.length) % list.length]);
-    var u = bestWebp(d) || d.jpg;
+    var u = d.webp || d.jpg;
     if (cache[u]) return;
     var im = new Image();
     im.decoding = "async";
@@ -106,13 +93,13 @@
     img.alt = d.alt;
     if (d.width) img.setAttribute("width", d.width);
     if (d.height) img.setAttribute("height", d.height);
-    var w = bestWebp(d);
-    if (w) webp.setAttribute("srcset", w); else webp.removeAttribute("srcset");
-    root.setAttribute("data-full", d.webp);
-    if (shownKey !== (w || d.jpg)) {
-      shownKey = w || d.jpg;
+    /* Show the largest copy (the full web-size file) so right-click
+       "Save image as" saves the full photo. */
+    var w = d.webp || d.jpg;
+    if (shownKey !== w) {
+      shownKey = w;
       root.classList.add("is-loading");
-      img.src = d.jpg;
+      img.src = w;
       if (img.complete && img.naturalWidth) loaded();
     }
     nameEl.textContent = d.caption;
@@ -163,7 +150,6 @@
     clearTimer = setTimeout(function () {
       clearTimer = 0;
       img.removeAttribute("src");
-      webp.removeAttribute("srcset");
       shownKey = "";
     }, 500);
     if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus({ preventScroll: true });
@@ -298,15 +284,6 @@
     setTimeout(function () { moved = false; }, 50);
   });
   root.addEventListener("touchcancel", function () { tracking = false; resetDrag(); });
-
-  /* Pinch-zoomed in: swap in the full 2400px copy for detail. */
-  if (window.visualViewport) {
-    window.visualViewport.addEventListener("resize", function () {
-      if (!isOpen || !zoomed()) return;
-      var full = root.getAttribute("data-full");
-      if (full && webp.getAttribute("srcset") !== full) { webp.setAttribute("srcset", full); shownKey = full; }
-    });
-  }
 
   window.addEventListener("gallery:reshuffled", function () { if (isOpen) close(); });
   window.addEventListener("pageshow", function (event) { if (event.persisted && isOpen) close(); });
