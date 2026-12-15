@@ -56,6 +56,74 @@
   var cache = {};
   var shownKey = "";
 
+  /* ---- Photo links: the open photo's title slug goes in the URL hash,
+     e.g. albums/landscapes.html#bright-wind-restless-water ---- */
+  var canHistory = !!(window.history && history.pushState);
+  var fromHash = false; /* opened from a link that already carried the hash */
+
+  function slugify(text) {
+    var t = String(text || "");
+    if (t.normalize) t = t.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    return t.toLowerCase()
+      .replace(/[\u2018\u2019']/g, "")
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
+
+  /* Slugs are fixed per photo (keyed by its file), so the shuffle never
+     changes them. If two photos in the album share a title, the later ones
+     in file-name order get -2, -3, ... */
+  var slugMap = null;
+  function slugs() {
+    if (slugMap) return slugMap;
+    slugMap = [];
+    var list = currentLinks().slice().sort(function (a, b) {
+      var ka = a.getAttribute("data-full-jpg") || a.getAttribute("href") || "";
+      var kb = b.getAttribute("data-full-jpg") || b.getAttribute("href") || "";
+      return ka < kb ? -1 : ka > kb ? 1 : 0;
+    });
+    var used = {};
+    list.forEach(function (link) {
+      var base = slugify(photoData(link).caption) || "photo";
+      var s = base, n = 1;
+      while (used[s]) { n++; s = base + "-" + n; }
+      used[s] = true;
+      slugMap.push({ link: link, slug: s });
+    });
+    return slugMap;
+  }
+  function slugFor(link) {
+    var m = slugs();
+    for (var i = 0; i < m.length; i++) if (m[i].link === link) return m[i].slug;
+    return "";
+  }
+  function currentSlug() {
+    var list = currentLinks();
+    return list[index] ? slugFor(list[index]) : "";
+  }
+  function indexForSlug(slug) {
+    var m = slugs();
+    var list = currentLinks();
+    for (var i = 0; i < m.length; i++) {
+      if (m[i].slug === slug) return list.indexOf(m[i].link);
+    }
+    return -1;
+  }
+  function hashSlug() {
+    var h = location.hash.replace(/^#/, "");
+    try { h = decodeURIComponent(h); } catch (e) {}
+    return h;
+  }
+  function pageUrl() { return location.pathname + location.search; }
+  function urlWithSlug(slug) { return pageUrl() + (slug ? "#" + slug : ""); }
+
+  /* Remove a leftover "#..." without adding a history entry. */
+  function clearHash() {
+    if (!location.hash || !canHistory) return;
+    try { history.replaceState(history.state, "", pageUrl()); } catch (e) {}
+  }
+
   function loaded() { root.classList.remove("is-loading"); }
   img.addEventListener("load", loaded);
   img.addEventListener("error", loaded);
@@ -109,7 +177,7 @@
     preload(index + 1);
     preload(index - 1);
     if (pushed) {
-      try { history.replaceState({ llLightbox: index }, ""); } catch (e) {}
+      try { history.replaceState({ llLightbox: index }, "", urlWithSlug(currentSlug())); } catch (e) {}
     }
   }
 
@@ -124,7 +192,8 @@
     window.scrollTo(0, lockedY);
   }
 
-  function open(i) {
+  function open(i, opts) {
+    opts = opts || {};
     lastFocus = document.activeElement;
     if (clearTimer) { clearTimeout(clearTimer); clearTimer = 0; }
     isOpen = true;
@@ -136,7 +205,26 @@
       setTimeout(function () { root.classList.remove("show-hint"); }, 2600);
       sessionStorageSet("ll-swipe-hint", "1");
     }
-    try { history.pushState({ llLightbox: index }, ""); pushed = true; } catch (e) { pushed = false; }
+    var url = urlWithSlug(currentSlug());
+    fromHash = false;
+    pushed = false;
+    if (opts.reopen) {
+      pushed = canHistory;
+    } else if (canHistory) {
+      try {
+        if (opts.fromHash && hashSlug() === currentSlug()) {
+          /* Arrived by a photo link: this entry is the album without the
+             hash; the next entry (same page, with the hash) shows the photo,
+             so Back closes the viewer and stays on the album. */
+          history.replaceState(null, "", pageUrl());
+          history.pushState({ llLightbox: index }, "", url);
+          fromHash = true;
+        } else {
+          history.pushState({ llLightbox: index }, "", url);
+        }
+        pushed = true;
+      } catch (e) { pushed = false; }
+    }
     btnClose.focus({ preventScroll: true });
   }
 
@@ -165,11 +253,37 @@
     } else {
       pushed = false;
       finishClose();
+      clearHash();
     }
   }
 
-  window.addEventListener("popstate", function () {
-    if (isOpen) { pushed = false; finishClose(); }
+  window.addEventListener("popstate", function (event) {
+    var st = event.state;
+    if (isOpen) {
+      pushed = false;
+      finishClose();
+      clearHash();
+      return;
+    }
+    /* Forward after Back closed the viewer: show the photo again. We are
+       already on the viewer's history entry, so don't add another one. */
+    if (st && st.llLightbox !== undefined && hashSlug()) {
+      var i = indexForSlug(hashSlug());
+      if (i >= 0) {
+        open(i, { reopen: true });
+      }
+    }
+  });
+
+  /* Photo link opened in this tab while the album is already showing, or
+     the hash edited by hand. */
+  window.addEventListener("hashchange", function () {
+    var slug = hashSlug();
+    if (!slug) return;
+    var i = indexForSlug(slug);
+    if (i < 0) return;
+    if (isOpen) { if (i !== index) show(i); return; }
+    open(i, { fromHash: true });
   });
 
   function sessionStorageGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
@@ -285,6 +399,16 @@
   });
   root.addEventListener("touchcancel", function () { tracking = false; resetDrag(); });
 
-  window.addEventListener("gallery:reshuffled", function () { if (isOpen) close(); });
+  window.addEventListener("gallery:reshuffled", function () { if (isOpen) close(); clearHash(); });
   window.addEventListener("pageshow", function (event) { if (event.persisted && isOpen) close(); });
+
+  /* Deep link: the grid has already been shuffled by gallery-shuffle.js
+     (this script is deferred), so the photo opens in the shuffled order. */
+  (function () {
+    var slug = hashSlug();
+    if (!slug) return;
+    var i = indexForSlug(slug);
+    if (i < 0) return; /* unknown hash: ignore */
+    open(i, { fromHash: true });
+  })();
 })();
