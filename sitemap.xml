@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lanternandleavesphotography.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/black-white.html</loc>
@@ -203,11 +203,7 @@
   </url>
   <url>
     <loc>https://lanternandleavesphotography.com/albums/city-architecture.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <image:image>
-      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-0807.jpg</image:loc>
-      <image:title>Gallery After Dark</image:title>
-    </image:image>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
       <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-1101.jpg</image:loc>
       <image:title>A Fir Dressed for Christmas</image:title>
@@ -323,6 +319,14 @@
     <image:image>
       <image:loc>https://lanternandleavesphotography.com/images/city-architecture/img-5950-edit.jpg</image:loc>
       <image:title>Stone Keep, Glass Towers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/allison.jpg</image:loc>
+      <image:title>Light Beyond the Old Arch</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lanternandleavesphotography.com/images/city-architecture/20190825-img-4963.jpg</image:loc>
+      <image:title>Rose Window in Clear Blue</image:title>
     </image:image>
   </url>
   <url>
