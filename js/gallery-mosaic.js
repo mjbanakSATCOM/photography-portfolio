@@ -148,7 +148,8 @@
     var frag = document.createDocumentFragment();
     var dpr = Math.min(3, window.devicePixelRatio || 1);
     var lcpSet = false;
-    boxes.forEach(function (b) {
+    var firstImg = null;
+    boxes.forEach(function (b, n) {
       var a = items[b[0]];
       a.style.left = b[1].toFixed(2) + "px";
       a.style.top = b[2].toFixed(2) + "px";
@@ -159,13 +160,19 @@
       // Tile-sized thumbnails; on 3x phones ask for 2x pixels (looks the same, much lighter).
       var src = a.querySelector("source");
       if (src) src.setAttribute("sizes", Math.ceil(b[3] * (dpr > 2 ? 2 / dpr : 1)) + "px");
+      var im = a.querySelector("img");
+      if (n === 0) firstImg = im;
+      if (n < 6 && im) im.setAttribute("loading", "eager");   // the opening prints load right away
       if (!lcpSet && b[3] * b[4] > W * W * 0.12) {           // first big print: load it first
-        var im = a.querySelector("img");
         if (im) { im.setAttribute("fetchpriority", "high"); im.setAttribute("loading", "eager"); }
         lcpSet = true;
       }
       frag.appendChild(a);
     });
+    if (!lcpSet && firstImg) {                                // no big print up top (narrow phones)
+      firstImg.setAttribute("fetchpriority", "high");
+      firstImg.setAttribute("loading", "eager");
+    }
     grid.appendChild(frag);
     grid.style.height = Math.max(0, y - g).toFixed(0) + "px";
     if (!deferred) deferFar();

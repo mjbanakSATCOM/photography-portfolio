@@ -35,7 +35,12 @@
     '  <picture>' +
     '    <img class="lightbox-image" alt="" draggable="false">' +
     "  </picture>" +
-    '  <figcaption class="lightbox-caption"><span class="lightbox-name"></span><span class="lightbox-count"></span></figcaption>' +
+    '  <figcaption class="lightbox-caption"><span class="lightbox-name"></span><span class="lightbox-count"></span>' +
+    '    <span class="lightbox-actions">' +
+    '      <button type="button" class="lightbox-action lightbox-copy" aria-live="polite">Copy link</button>' +
+    '      <a class="lightbox-action lightbox-save" href="#" download>Save</a>' +
+    "    </span>" +
+    "  </figcaption>" +
     "</figure>" +
     "</div>" +
     '<span class="lightbox-spinner" aria-hidden="true"></span>' +
@@ -172,6 +177,12 @@
     }
     nameEl.textContent = d.caption;
     countEl.textContent = (index + 1) + " / " + list.length;
+    refreshSave();
+    if (btnCopy.textContent !== "Copy link") {
+      clearTimeout(copyTimer);
+      btnCopy.textContent = "Copy link";
+      btnCopy.classList.remove("is-done");
+    }
     btnPrev.disabled = list.length < 2;
     btnNext.disabled = list.length < 2;
     preload(index + 1);
@@ -318,6 +329,116 @@
     open(i);
   });
 
+  /* ---- Quiet caption actions: Copy link (the photo's own URL) and Save
+     (the full web-size photo). Both stay inside the viewer. ---- */
+  var btnCopy = root.querySelector(".lightbox-copy");
+  var btnSave = root.querySelector(".lightbox-save");
+  var copyTimer = 0;
+
+  function permalink() {
+    var slug = currentSlug();
+    return location.origin && location.origin !== "null"
+      ? location.origin + urlWithSlug(slug)
+      : location.href;
+  }
+  function copyFallback(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    root.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus({ preventScroll: true });
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+    } catch (e) { ok = false; }
+    ta.remove();
+    btnCopy.focus({ preventScroll: true });
+    return ok;
+  }
+  function copied(ok) {
+    if (!ok) return;
+    btnCopy.textContent = "Copied";
+    btnCopy.classList.add("is-done");
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function () {
+      btnCopy.textContent = "Copy link";
+      btnCopy.classList.remove("is-done");
+    }, 1800);
+  }
+  btnCopy.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    var text = permalink();
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { copied(true); }, function () { copied(copyFallback(text)); });
+    } else {
+      copied(copyFallback(text));
+    }
+  });
+
+  function fullPhoto() {
+    var list = currentLinks();
+    if (!list[index]) return null;
+    var d = photoData(list[index]);
+    var u = d.webp || d.jpg;
+    var ext = (u.split("?")[0].match(/.([a-z0-9]+)$/i) || [0, "webp"])[1];
+    return { url: u, name: (currentSlug() || "photo") + "." + ext };
+  }
+  function refreshSave() {
+    var f = fullPhoto();
+    if (!f) return;
+    btnSave.setAttribute("href", f.url);
+    btnSave.setAttribute("download", f.name);
+  }
+  function saveBlob(blob, name) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); URL.revokeObjectURL(url); }, 4000);
+  }
+  btnSave.addEventListener("click", function (event) {
+    event.stopPropagation();
+    var f = fullPhoto();
+    if (!f) { event.preventDefault(); return; }
+    refreshSave();
+    /* Fetch the file and save it from a blob, so the page (and the
+       viewer's Back-button history) never navigates away. */
+    if (window.fetch && window.Blob && window.URL && URL.createObjectURL) {
+      event.preventDefault();
+      fetch(f.url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.blob();
+      }).then(function (blob) {
+        saveBlob(blob, f.name);
+      }).catch(function () {
+        var a = document.createElement("a");
+        a.href = f.url;
+        a.download = f.name;
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { a.remove(); }, 1000);
+      });
+    }
+    /* Otherwise the link's own download attribute saves the photo. */
+  });
+  /* Keep swipes that start on the buttons from dragging the photo. */
+  [btnCopy, btnSave].forEach(function (b) {
+    b.addEventListener("touchstart", function (e) { e.stopPropagation(); }, { passive: true });
+    b.addEventListener("touchmove", function (e) { e.stopPropagation(); }, { passive: true });
+    b.addEventListener("touchend", function (e) { e.stopPropagation(); }, { passive: true });
+  });
+
   btnClose.addEventListener("click", close);
   btnPrev.addEventListener("click", function () { go(-1); });
   btnNext.addEventListener("click", function () { go(1); });
@@ -333,7 +454,7 @@
     else if (event.key === "ArrowLeft") { event.preventDefault(); go(-1); }
     else if (event.key === "ArrowRight") { event.preventDefault(); go(1); }
     else if (event.key === "Tab") {
-      var focusable = [btnClose, btnPrev, btnNext].filter(function (b) {
+      var focusable = [btnClose, btnPrev, btnNext, btnCopy, btnSave].filter(function (b) {
         return !b.disabled && b.offsetParent !== null;
       });
       var first = focusable[0];
